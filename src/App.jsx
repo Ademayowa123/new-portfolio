@@ -1,9 +1,9 @@
 const projects = [
   {
     name: 'AttendNG',
-    meta: 'Ongoing — Personal project, built in public',
-    desc: 'A teacher-facing web app for school attendance management. Teachers set up their school, class, and term info, then track daily and weekly attendance online, with full cross-device sync between a classroom PC and their phone.',
-    stack: ['HTML', 'SCSS', 'JavaScript', 'Supabase', 'Chart.js', 'ExcelJS'],
+    meta: '2026 — School Management Platform',
+    desc: 'A comprehensive school management platform designed to streamline school administration and academic operations. Schools can manage teachers, students, classes, academic sessions, and terms, while teachers handle attendance tracking and result entry. The platform also supports result computation, broadsheet generation, and academic reporting, with role-based access for superadmins, school admins, and teachers. Built with a school-centered structure to ensure each institution manages its own data independently.',
+    stack: ['HTML', 'SCSS', 'JavaScript', 'Supabase', 'ExcelJS'],
     href: 'https://attendng.vercel.app/',
   },
   {
