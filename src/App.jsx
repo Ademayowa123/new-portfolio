@@ -4,7 +4,14 @@ const projects = [
     meta: 'Ongoing — Personal project, built in public',
     desc: 'A teacher-facing web app for school attendance management. Teachers set up their school, class, and term info, then track daily and weekly attendance online, with full cross-device sync between a classroom PC and their phone.',
     stack: ['HTML', 'SCSS', 'JavaScript', 'Supabase', 'Chart.js', 'ExcelJS'],
-    href: 'https://github.com/ademayowa123/attendng',
+    href: 'https://attendng.vercel.app/',
+  },
+  {
+    name: 'Lagos State Promotion Exercise',
+    meta: '2026 — Personal project, built in public',
+    desc: 'A web-based CBT platform designed to help candidates prepare for the Lagos State Promotion Examination. Candidates can practise with a structured question bank, take timed mock examinations, and review their performance. The platform also features an administrative dashboard for managing questions and examination content, with Supabase integration for data storage.',
+    stack: ['React', 'JavaScript', 'JSON', 'Supabase'],
+    href: 'https://lagosstatepromotion.vercel.app/',
   },
   {
     name: 'Portfolio',
@@ -108,7 +115,7 @@ export default function App() {
           <div className="wrap">
             <div className="section-head">
               <h2>Selected work</h2>
-              <span className="index">07 projects</span>
+              <span className="index">08 projects</span>
             </div>
             {projects.map((p) => (
               <article className="project" key={p.name}>
