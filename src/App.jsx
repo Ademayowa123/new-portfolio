@@ -11,7 +11,7 @@ const projects = [
     meta: '2026 — Personal project, built in public',
     desc: 'A web-based CBT platform designed to help candidates prepare for the Lagos State Promotion Examination. Candidates can practise with a structured question bank, take timed mock examinations, and review their performance. The platform also features an administrative dashboard for managing questions and examination content, with Supabase integration for data storage.',
     stack: ['React', 'JavaScript', 'JSON', 'Supabase'],
-    href: 'https://lagosstatepromotion.vercel.app/',
+    href: 'https://lagos-promotion.vercel.app/',
   },
   {
     name: 'Portfolio',
